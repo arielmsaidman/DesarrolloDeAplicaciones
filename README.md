@@ -6,6 +6,11 @@ La aplicación utiliza **Firebase Authentication** para la autenticación de usu
 
 ---
 
+Para la entrega final, se proporciona la URL de descarga directa de la APK de la app en funcionamiento. La información sensible sobre la configuración de firestore se encuentra cargada en EAS. Link de instalación:
+https://expo.dev/accounts/arielsaidman/projects/taskflow/builds/f33d3f5e-5933-4221-83a8-a98c8fae8330
+
+
+
 ## Funcionalidades
 
 ### 1. Autenticación de usuarios
@@ -67,7 +72,9 @@ La aplicación utiliza **React Navigation** para organizar las diferentes pantal
 - **TaskDetail:** visualización de la información detallada de una tarea.
 - **TaskForm:** formulario para crear nuevas tareas.
 
-También incluye pantallas de autenticación para el registro y el inicio de sesión.
+### 5. Capturas de pantallas
+Incluye pantallas de autenticación para el registro y el inicio de sesión, el perfil del usuario, la listas de tareas, y el detalle de cada tarea.
+Las capturas se encuentran en la carpeta ScreenhotApp, dentro de la carpeta assets
 
 ---
 
